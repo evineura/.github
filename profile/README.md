@@ -29,15 +29,15 @@
 
 ## Publications
 
-Our papers and preprints are listed on the [Publications page](https://evineura.github.io/#publications). Code is released here alongside papers wherever licences allow.
+Our papers and preprints are listed on the [Publications page](https://evineura.github.io/#publications).
 
 ## Research conduct
 
-Every number comes from a logged, repeatable run. We use clean data splits and strong baselines, report failures alongside results, and give credit by contribution. [Read our standards](https://evineura.github.io/#conduct).
+We use clean data splits and strong baselines, report failures alongside results, and give credit by contribution. [Read our standards](https://evineura.github.io/#conduct).
 
 ## Join us
 
-We welcome students who want to work on AI perception safety. Email **evineura@gmail.com** with your CV attached and a short note on your experience and how you would contribute. New members start in the Certify pillar, building benchmarks and testing models. [Learn more](https://evineura.github.io/#join).
+We welcome students / collaborators who want to work on AI perception safety. Email **evineura@gmail.com** with your CV attached and a short note on your experience and how you would contribute. New members start in the Certify pillar, building benchmarks and testing models. [Learn more](https://evineura.github.io/#join).
 
 ---
 
